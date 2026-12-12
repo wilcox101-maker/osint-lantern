@@ -7,7 +7,7 @@ $Port = 43123
 $NodeVersion = "v22.20.0"
 $Repo = "https://github.com/wilcox101-maker/osint-lantern.git"
 
-# $env:TEMP on a profile whose folder name contains a dot (e.g. "d.wilcox")
+# $env:TEMP on a profile whose folder name contains a dot (e.g. "first.last")
 # expands to an 8.3 short path like C:\Users\D8EF9~1.WIL\AppData\Local\Temp.
 # Test-Path, Invoke-WebRequest and Expand-Archive tolerate that short name, but
 # Set-Location and Rename-Item fail on it ("An object at the specified path ...
